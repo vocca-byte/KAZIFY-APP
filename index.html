@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazify System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h1>KAZIFY SYSTEM</h1>
+        <div>
+            <button onclick="showSection('home')">Home</button>
+            <button onclick="showSection('companies')">Companies</button>
+            <button onclick="showSection('graduates')">Graduates</button>
+            <button onclick="showSection('events')">Events</button>
+            <button onclick="showSection('jobs')">Job Listings</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div id="home" class="section">
+        <h2>Welcome to the Kazify Support System</h2>
+        <p>Connect with companies, graduates, and events to enhance career opportunities.</p>
+    </div>
+
+    <!-- Add Company Section -->
+    <div id="companies" class="section hidden">
+        <h2>Add a Company</h2>
+        <input type="text" id="companyName" placeholder="Company Name">
+        <input type="text" id="industry" placeholder="Industry">
+        <button onclick="addCompany()">Add Company</button>
+        <ul id="companyList"></ul>
+    </div>
+
+    <!-- Add Graduate Section -->
+    <div id="graduates" class="section hidden">
+        <h2>Add a Graduate</h2>
+        <input type="text" id="graduateName" placeholder="Graduate Name">
+        <input type="text" id="skills" placeholder="Skills">
+        <button onclick="addGraduate()">Add Graduate</button>
+        <ul id="graduateList"></ul>
+    </div>
+
+    <!-- Add Event Section -->
+    <div id="events" class="section hidden">
+        <h2>Add an Event</h2>
+        <input type="text" id="eventName" placeholder="Event Name">
+        <input type="date" id="eventDate">
+        <input type="text" id="eventType" placeholder="Event Type">
+        <button onclick="addEvent()">Add Event</button>
+        <ul id="eventList"></ul>
+    </div>
+
+    <!-- Add Job Listings -->
+    <div id="jobs" class="section hidden">
+        <h2>Add a Job Listing</h2>
+        <input type="text" id="jobTitle" placeholder="Job Title">
+        <input type="text" id="jobCompany" placeholder="Company Name">
+        <input type="text" id="jobRequirements" placeholder="Job Requirements">
+        <button onclick="addJob()">Add Job</button>
+        <ul id="jobList"></ul>
+        <ul>
+            <li>Software Engineer - Google</li>
+            <li>Data Analyst - Microsoft</li>
+            <li>Product Manager - Apple</li>
+        </ul>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+        <button onclick="hostCareerFair()">Host Career Fair</button>
+        <button onclick="hostWebinar()">Host Webinar</button>
+        <button onclick="network()">Network</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
